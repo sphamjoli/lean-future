@@ -1,8 +1,13 @@
 # A Formalisation of Rust's `Future` Trait in Lean
 
-![Status: proof of concept](https://img.shields.io/badge/status-proof%20of%20concept-orange) ![Academic prototype](https://img.shields.io/badge/academic-prototype-blue) ![Lean 4](https://img.shields.io/badge/Lean-4.36-purple) ![Rust 1.97.1](https://img.shields.io/badge/Rust-1.97.1-brown)
+![Status: work in progress](https://img.shields.io/badge/status-work%20in%20progress-red) ![Proof of concept](https://img.shields.io/badge/proof%20of-concept-orange) ![Academic prototype](https://img.shields.io/badge/academic-prototype-blue) ![Lean 4](https://img.shields.io/badge/Lean-4.36-purple) ![Rust 1.97.1](https://img.shields.io/badge/Rust-1.97.1-brown)
 
-> **Academic prototype.** This is a research proof of concept. It is not a verified library, it makes no guarantees about any production Rust code, and parts of the model are still open work, as marked throughout.
+> **Work in progress.** This formalisation is incomplete and changes often. Definitions, rule wording and proofs may all change without notice.
+>
+> - **In place:** the trace model, the rules, the proofs marked **Proved** below, and one complete example, the oneshot channel.
+> - **Not yet in place:** a proof that any real Rust future keeps every promise, a refinement proof linking the Lean model to compiled Rust code, so no proved property yet carries over to it, and many claims still marked **Modelled** (stated but unproved) or **Open**.
+>
+> **Academic prototype.** This is a research proof of concept. It is not a verified library, and it makes no guarantees about any production Rust code.
 
 This project is an attempt to formalise the `Future` trait of the Rust standard library. A *trait* in Rust is a named set of operations that a type promises to provide. The documentation defines `Future` as follows:
 
